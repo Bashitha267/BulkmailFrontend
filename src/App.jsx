@@ -56,6 +56,7 @@ export default function App() {
             <Route index element={<Dashboard />} />
             <Route path="dashboard" element={<Navigate to="/" replace />} />
             <Route path="domains" element={<Domains />} />
+            <Route path="domains/:name" element={<Domains />} />
             <Route path="contacts" element={<Contacts />} />
             <Route path="contacts/:id" element={<ContactDetail />} />
             <Route path="segments" element={<Segments />} />

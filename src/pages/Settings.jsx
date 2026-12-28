@@ -636,7 +636,7 @@ export default function Settings() {
                 </div>
                 <input
                   type="text"
-                  placeholder="e.g. electronicdiplomacy.com"
+                  placeholder="e.g. treeteaceylon.com"
                   value={newDomainName}
                   onChange={(e) => setNewDomainName(e.target.value)}
                   className="w-full bg-white border border-gray-200 rounded-xl p-2 text-xs font-mono font-bold"
@@ -659,7 +659,7 @@ export default function Settings() {
                   return (
                     <div
                       key={dom.name}
-                      onClick={() => navigate('/domains')}
+                      onClick={() => navigate(`/domains/${encodeURIComponent(dom.name)}`)}
                       className="p-3.5 rounded-2xl bg-amber-50/60 hover:bg-amber-50 border border-amber-200 flex items-center justify-between cursor-pointer transition-colors"
                     >
                       <span className="text-xs font-bold text-gray-900 font-mono">{dom.name}</span>
@@ -702,7 +702,7 @@ export default function Settings() {
                 </div>
                 <input
                   type="email"
-                  placeholder="e.g. newsletter@yourcompany.com"
+                  placeholder="e.g. newsletter@treeteaceylon.com"
                   value={newSenderEmail}
                   onChange={(e) => setNewSenderEmail(e.target.value)}
                   className="w-full bg-white border border-gray-200 rounded-xl p-2 text-xs font-mono font-bold"
